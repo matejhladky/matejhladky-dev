@@ -18,11 +18,15 @@
 - Linus Torvalds: Just for Fun
 - Simon J. D. Prince: Understanding Deep Learning
 - Marco Pierre White: White Heat
+- Alice Schroeder: The Snowball: Warren Buffett and the Business of Life
+- Andrew D. Huberman: Protocols: An Operating Manual for the Human Body
+- Robert Greene: Mastery
 
 # other
 - Aldous Huxley: Brave New World
 - Anil Ananthaswamy: Why Machines Learn
 - Bjørn Lomborg: How to Spend $75 Billion to Make the World a Better Place
+- Erich Neumann: The Origins and History of Consciousness
 - Fei-Fei Li: The Worlds I See
 - François Fleuret: The Little Book of Deep Learning
 - Marvin Minsky, Seymour Papert: Perceptrons: An Introduction to Computational Geometry
@@ -34,11 +38,11 @@
 - Richard P. Feynman: Six Not-So-Easy Pieces
 - Richard P. Feynman: The Pleasure of Finding Things Out
 - Robert Graves: I, Claudius
-- Robert Greene: Mastery
 - Sebastian Raschka: Machine Learning with PyTorch and Scikit-Learn
 - Seth Weidman: Deep Learning from Scratch
 - Vivienne Sze, Yu-Hsin Chen, Tien-Ju Yang, Joel S. Emer: Efficient Processing of Deep Neural Networks
 - Walter Isaacson: Einstein: His Life and Universe
+- William L. Shirer: The Rise and Fall of the Third Reich
 
 # hidden
 - Adolf Hitler: Mein Kampf
@@ -82,7 +86,6 @@
 - Emily Brontë: Wuthering Heights
 - Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides: Design Patterns: Elements of Reusable Object-Oriented Software
 - Erich Neumann: The Great Mother
-- Erich Neumann: The Origins and History of Consciousness
 - Ernest Becker: The Denial of Death
 - Ernest S. Bates: The Bible: Designed to Be Read as Living Literature
 - Erwin Kreyszig: Introductory Functional Analysis with Applications
@@ -172,4 +175,3 @@
 - Tom Wolfe: The Electric Kool-Aid Acid Test
 - William Aspray: Computing Before Computers
 - William Golding: Lord of the Flies
-- William L. Shirer: The Rise and Fall of the Third Reich
