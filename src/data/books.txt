@@ -21,6 +21,9 @@
 - Alice Schroeder: The Snowball: Warren Buffett and the Business of Life
 - Andrew D. Huberman: Protocols: An Operating Manual for the Human Body
 - Robert Greene: Mastery
+- Leiths School of Food and Wine: Leiths How to Cook
+- Michael Ruhlman: Ruhlman's Twenty: 20 Techniques, 100 Recipes, A Cook's Manifesto
+- Samin Nosrat: Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking
 
 # other
 - Aldous Huxley: Brave New World
@@ -29,9 +32,7 @@
 - Erich Neumann: The Origins and History of Consciousness
 - Fei-Fei Li: The Worlds I See
 - François Fleuret: The Little Book of Deep Learning
-- Leiths School of Food and Wine: Leiths How to Cook
 - Marvin Minsky, Seymour Papert: Perceptrons: An Introduction to Computational Geometry
-- Michael Ruhlman: Ruhlman's Twenty: 20 Techniques, 100 Recipes, A Cook's Manifesto
 - Nils J. Nilsson: Learning Machines
 - Norbert Wiener: Cybernetics: Or Control and Communication in the Animal and the Machine
 - Oliver Sacks: Awakenings
@@ -40,7 +41,6 @@
 - Richard P. Feynman: Six Not-So-Easy Pieces
 - Richard P. Feynman: The Pleasure of Finding Things Out
 - Robert Graves: I, Claudius
-- Samin Nosrat: Salt, Fat, Acid, Heat: Mastering the Elements of Good Cooking
 - Sebastian Raschka: Machine Learning with PyTorch and Scikit-Learn
 - Seth Weidman: Deep Learning from Scratch
 - Vivienne Sze, Yu-Hsin Chen, Tien-Ju Yang, Joel S. Emer: Efficient Processing of Deep Neural Networks
